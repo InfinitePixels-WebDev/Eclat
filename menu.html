@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Éclat | Menu</title>
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cinzel:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap"
+			rel="stylesheet" />
+		<style>
+			:root {
+				--gold: #c6a87d;
+				--dark: #1a1a1a;
+				--light: #f8f5f0;
+				--transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+			}
+			* {
+				margin: 0;
+				padding: 0;
+				box-sizing: border-box;
+			}
+			body {
+				font-family: "Montserrat", sans-serif;
+				color: var(--light);
+				background-color: var(--dark);
+				line-height: 1.6;
+				overflow-x: hidden;
+			}
+			header {
+				width: 100vw;
+				padding: 30px 0 20px 0;
+				background: transparent;
+				display: flex;
+				justify-content: center;
+				align-items: center;
+			}
+			.logo {
+				font-family: "Cinzel", serif;
+				font-size: 2.2rem;
+				color: var(--gold);
+				text-decoration: none;
+				display: flex;
+				align-items: center;
+				letter-spacing: 2px;
+			}
+			.logo span {
+				color: var(--light);
+			}
+			.menu-title {
+				text-align: center;
+				margin: 40px 0 20px 0;
+			}
+			.menu-title h1 {
+				font-family: "Playfair Display", serif;
+				font-size: 3.5rem;
+				color: var(--gold);
+				letter-spacing: 2px;
+				margin-bottom: 10px;
+			}
+			.menu-title p {
+				color: #b89b6b;
+				font-size: 1.2rem;
+				font-weight: 300;
+				letter-spacing: 1px;
+			}
+			.menu-section {
+				max-width: 1200px;
+				margin: 40px auto 0 auto;
+				padding: 0 20px;
+				display: grid;
+				grid-template-columns: 1fr 1fr;
+				gap: 180px; /* spacing between columns */
+			}
+			.menu-category {
+				margin-bottom: 40px;
+			}
+			.menu-category h2 {
+				font-family: "Playfair Display", serif;
+				color: var(--gold);
+				font-size: 2rem;
+				margin-bottom: 18px;
+				letter-spacing: 1px;
+				border-bottom: 1px solid #333;
+				padding-bottom: 8px;
+				text-align: left;
+			}
+			.menu-list {
+				list-style: none;
+			}
+			.menu-item {
+				display: flex;
+				justify-content: space-between;
+				align-items: flex-end;
+				margin-bottom: 22px;
+				padding-bottom: 12px;
+				border-bottom: 1px dashed #333;
+			}
+			.menu-item:last-child {
+				border-bottom: none;
+			}
+			.item-info {
+				flex: 1;
+			}
+			.item-name {
+				font-family: "Playfair Display", serif;
+				font-size: 1.15rem;
+				color: var(--light);
+				font-weight: 500;
+			}
+			.item-desc {
+				font-size: 0.98rem;
+				color: #b89b6b;
+				font-weight: 300;
+				margin-top: 2px;
+			}
+			.item-price {
+				color: var(--gold);
+				font-size: 1.1rem;
+				font-family: "Montserrat", sans-serif;
+				margin-left: 30px;
+				min-width: 60px;
+				text-align: right;
+			}
+			@media (max-width: 600px) {
+				.menu-title h1 {
+					font-size: 2.1rem;
+				}
+				.menu-section {
+					padding: 0 8px;
+				}
+				.menu-category h2 {
+					font-size: 1.2rem;
+				}
+				.item-name {
+					font-size: 1rem;
+				}
+				.item-price {
+					font-size: 1rem;
+				}
+			}
+			/* On mobile, make it single column again */
+			@media (max-width: 900px) {
+				.menu-section {
+					grid-template-columns: 1fr;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<header>
+			<a href="index.html" class="logo">Éclat<span>.</span></a>
+		</header>
+		<div class="menu-title">
+			<h1>Menu</h1>
+			<p>Discover our culinary journey</p>
+		</div>
+		<main class="menu-section">
+			<section class="menu-category">
+				<h2>Appetizers</h2>
+				<ul class="menu-list">
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Oysters on the Half Shell</span>
+							<div class="item-desc">Freshly shucked, mignonette, lemon</div>
+						</div>
+						<span class="item-price">EGP 480</span>
+					</li>
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Foie Gras Torchon</span>
+							<div class="item-desc">Brioche, fig jam, sea salt</div>
+						</div>
+						<span class="item-price">EGP 560</span>
+					</li>
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Heirloom Tomato Carpaccio</span>
+							<div class="item-desc">Basil oil, microgreens, sea salt</div>
+						</div>
+						<span class="item-price">EGP 360</span>
+					</li>
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Truffle Mushroom Soup</span>
+							<div class="item-desc">Porcini, black truffle, chive crème</div>
+						</div>
+						<span class="item-price">EGP 440</span>
+					</li>
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Ahi Tuna Tartare</span>
+							<div class="item-desc">Avocado, sesame, ginger soy</div>
+						</div>
+						<span class="item-price">EGP 520</span>
+					</li>
+				</ul>
+			</section>
+			<section class="menu-category">
+				<h2>Salads</h2>
+				<ul class="menu-list">
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Baby Beet Salad</span>
+							<div class="item-desc">
+								Goat cheese, pistachio, citrus vinaigrette
+							</div>
+						</div>
+						<span class="item-price">EGP 320</span>
+					</li>
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Caesar Salad</span>
+							<div class="item-desc">Parmesan, anchovy, sourdough croutons</div>
+						</div>
+						<span class="item-price">EGP 300</span>
+					</li>
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Burrata & Heirloom Tomato</span>
+							<div class="item-desc">Basil, olive oil, balsamic</div>
+						</div>
+						<span class="item-price">EGP 380</span>
+					</li>
+				</ul>
+			</section>
+			<section class="menu-category">
+				<h2>Main Courses</h2>
+				<ul class="menu-list">
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Beef Wellington</span>
+							<div class="item-desc">
+								Prime tenderloin, mushroom duxelles, puff pastry
+							</div>
+						</div>
+						<span class="item-price">EGP 1120</span>
+					</li>
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Seared Sea Bass</span>
+							<div class="item-desc">Lemon beurre blanc, asparagus, caviar</div>
+						</div>
+						<span class="item-price">EGP 960</span>
+					</li>
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Wild Mushroom Risotto</span>
+							<div class="item-desc">Parmesan, black truffle, white wine</div>
+						</div>
+						<span class="item-price">EGP 760</span>
+					</li>
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Herb-Crusted Rack of Lamb</span>
+							<div class="item-desc">Rosemary jus, root vegetables</div>
+						</div>
+						<span class="item-price">EGP 1040</span>
+					</li>
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Roasted Duck Breast</span>
+							<div class="item-desc">Cherry gastrique, farro, baby carrots</div>
+						</div>
+						<span class="item-price">EGP 880</span>
+					</li>
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Lobster Tagliatelle</span>
+							<div class="item-desc">Fresh pasta, tomato cream, basil</div>
+						</div>
+						<span class="item-price">EGP 980</span>
+					</li>
+				</ul>
+			</section>
+			<section class="menu-category">
+				<h2>Sides</h2>
+				<ul class="menu-list">
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Truffle Parmesan Fries</span>
+							<div class="item-desc">Hand-cut, truffle oil, parmesan</div>
+						</div>
+						<span class="item-price">EGP 240</span>
+					</li>
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Charred Broccolini</span>
+							<div class="item-desc">Lemon, chili flakes</div>
+						</div>
+						<span class="item-price">EGP 200</span>
+					</li>
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Whipped Yukon Potatoes</span>
+							<div class="item-desc">Chive, butter</div>
+						</div>
+						<span class="item-price">EGP 220</span>
+						<span class="item-price">EGP 480</span>
+					</li>
+				</ul>
+			</section>
+			<section class="menu-category">
+				<h2>Desserts</h2>
+				<ul class="menu-list">
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Grand Marnier Soufflé</span>
+							<div class="item-desc">Orange zest, vanilla bean ice cream</div>
+						</div>
+					</li>
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Chocolate Hazelnut Tart</span>
+							<div class="item-desc">
+								Dark chocolate, hazelnut praline, gold leaf
+							</div>
+						</div>
+						<span class="item-price">EGP 400</span>
+						<span class="item-price">EGP 360</span>
+					</li>
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Lemon Verbena Panna Cotta</span>
+							<div class="item-desc">Fresh berries, almond tuile</div>
+						</div>
+					</li>
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Classic Crème Brûlée</span>
+							<div class="item-desc">Madagascar vanilla, caramelized sugar</div>
+						</div>
+						<span class="item-price">EGP 340</span>
+					</li>
+				</ul>
+			</section>
+			<section class="menu-category">
+				<h2>Wine Selection</h2>
+				<ul class="menu-list">
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Château Margaux 2015</span>
+							<div class="item-desc">Bordeaux, France</div>
+						</div>
+						<span class="item-price">EGP 6400</span>
+					</li>
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Cloudy Bay Sauvignon Blanc</span>
+							<div class="item-desc">Marlborough, New Zealand</div>
+						</div>
+						<span class="item-price">EGP 1360</span>
+					</li>
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Veuve Clicquot Brut</span>
+							<div class="item-desc">Champagne, France</div>
+						</div>
+						<span class="item-price">EGP 2200</span>
+					</li>
+					<li class="menu-item">
+						<div class="item-info">
+							<span class="item-name">Silver Oak Cabernet Sauvignon</span>
+							<div class="item-desc">Napa Valley, USA</div>
+						</div>
+						<span class="item-price">EGP 2900</span>
+					</li>
+				</ul>
+			</section>
+		</main>
+	</body>
+</html>

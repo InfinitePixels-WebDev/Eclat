@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Éclat | Fine Dining Experience</title>
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cinzel:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap"
+			rel="stylesheet" />
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<!-- Loading Animation -->
+		<div class="loader" id="loader">
+			<div class="loader-circle"></div>
+		</div>
+
+		<!-- Custom Cursor -->
+		<div class="custom-cursor" id="custom-cursor"></div>
+		<div class="cursor-follower" id="cursor-follower"></div>
+
+		<!-- Header -->
+		<header>
+			<div class="container header-container">
+				<a href="#" class="logo">Éclat<span>.</span></a>
+				<ul class="nav-links">
+					<li><a href="#home" class="active">Home</a></li>
+					<li><a href="#about">About</a></li>
+					<li><a href="#menu">Menu</a></li>
+					<li><a href="#gallery">Gallery</a></li>
+					<li><a href="#chefs">Chefs</a></li>
+					<li><a href="#events">Events</a></li>
+					<li><a href="#reservation">Reservations</a></li>
+				</ul>
+				<button class="reserve-btn">Reserve a Table</button>
+				<button class="mobile-menu-btn">
+					<i class="fas fa-bars"></i>
+				</button>
+			</div>
+		</header>
+
+		<!-- Mobile Navigation -->
+		<div class="mobile-nav" id="mobile-nav">
+			<button class="close-mobile-nav">
+				<i class="fas fa-times"></i>
+			</button>
+			<ul class="mobile-nav-links">
+				<li><a href="#home" class="active">Home</a></li>
+				<li><a href="#about">About</a></li>
+				<li><a href="#menu">Menu</a></li>
+				<li><a href="#gallery">Gallery</a></li>
+				<li><a href="#chefs">Chefs</a></li>
+				<li><a href="#events">Events</a></li>
+				<li><a href="#reservation">Reservations</a></li>
+			</ul>
+		</div>
+
+		<!-- Hero Section -->
+		<section class="hero" id="home">
+			<div class="hero-content">
+				<h1>Éclat Restaurant</h1>
+				<p>
+					Experience the pinnacle of fine dining where culinary artistry meets
+					exceptional ambiance
+				</p>
+				<div class="hero-btns">
+					<a href="menu.html" class="btn btn-primary" target="_blank"
+						>View Our Menu</a
+					>
+					<a href="#reservation" class="btn btn-secondary">Book a Table</a>
+				</div>
+			</div>
+		</section>
+
+		<!-- About Section -->
+		<section class="section" id="about">
+			<div class="container">
+				<div class="section-title">
+					<h2>Our Story</h2>
+				</div>
+				<div class="about-content">
+					<div class="about-text">
+						<h3>Crafting Culinary Excellence Since 1998</h3>
+						<p>
+							Éclat was born from a passion for exceptional cuisine and
+							unparalleled dining experiences. Our founder, Chef Alexandre
+							Dubois, envisioned a place where gastronomy becomes an art form
+							and every meal is a celebration.
+						</p>
+						<p>
+							Today, our Michelin-starred restaurant continues to push the
+							boundaries of culinary innovation while honoring traditional
+							techniques and the finest seasonal ingredients sourced from local
+							producers and international markets.
+						</p>
+						<p>
+							Our elegant dining room features custom-designed furniture, soft
+							lighting, and curated artwork, creating an atmosphere of refined
+							luxury that complements our exquisite cuisine.
+						</p>
+						<button class="btn btn-primary">Learn More About Us</button>
+					</div>
+					<div class="about-image">
+						<img
+							src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+							alt="Restaurant Interior" />
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Menu Section -->
+		<section class="section menu" id="menu">
+			<div class="container">
+				<div class="section-title">
+					<h2>Signature Dishes</h2>
+				</div>
+				<div class="menu-items">
+					<div class="menu-item">
+						<img
+							src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=869&q=80"
+							alt="Truffle Risotto" />
+						<h3>Truffle Infused Risotto</h3>
+						<p>
+							Arborio rice with black truffle, parmesan, and white wine
+							reduction
+						</p>
+						<span class="price">$42</span>
+					</div>
+					<div class="menu-item">
+						<img
+							src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80"
+							alt="Beef Wellington" />
+						<h3>Beef Wellington</h3>
+						<p>
+							Prime beef tenderloin wrapped in puff pastry with mushroom
+							duxelles
+						</p>
+						<span class="price">$56</span>
+					</div>
+					<div class="menu-item">
+						<img
+							src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=964&q=80"
+							alt="Chocolate Soufflé" />
+						<h3>Grand Marnier Soufflé</h3>
+						<p>
+							Light chocolate soufflé with orange zest and vanilla bean ice
+							cream
+						</p>
+						<span class="price">$24</span>
+					</div>
+				</div>
+				<div style="text-align: center; margin-top: 40px">
+					<a href="menu.html" class="btn btn-secondary">View Full Menu</a>
+				</div>
+			</div>
+		</section>
+
+		<!-- Gallery Section -->
+		<section class="section" id="gallery">
+			<div class="container">
+				<div class="section-title">
+					<h2>Gallery</h2>
+				</div>
+				<div class="gallery-carousel">
+					<div class="gallery-track" id="galleryTrack">
+						<div class="gallery-item">
+							<img
+								src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80"
+								alt="Restaurant Ambiance" />
+						</div>
+						<div class="gallery-item">
+							<img
+								src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+								alt="Fine Dining" />
+						</div>
+						<div class="gallery-item">
+							<img
+								src="https://images.unsplash.com/photo-1600891964092-4316c288032e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80"
+								alt="Gourmet Dish" />
+						</div>
+						<div class="gallery-item">
+							<img
+								src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+								alt="Chef Preparing Food" />
+						</div>
+						<div class="gallery-item">
+							<img
+								src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80"
+								alt="Wine Selection" />
+						</div>
+						<div class="gallery-item">
+							<img
+								src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80"
+								alt="Dessert Presentation" />
+						</div>
+						<!-- Duplicate for seamless loop -->
+						<div class="gallery-item">
+							<img
+								src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80"
+								alt="Restaurant Ambiance" />
+						</div>
+						<div class="gallery-item">
+							<img
+								src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+								alt="Fine Dining" />
+						</div>
+						<div class="gallery-item">
+							<img
+								src="https://images.unsplash.com/photo-1600891964092-4316c288032e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80"
+								alt="Gourmet Dish" />
+						</div>
+						<div class="gallery-item">
+							<img
+								src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+								alt="Chef Preparing Food" />
+						</div>
+						<div class="gallery-item">
+							<img
+								src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80"
+								alt="Wine Selection" />
+						</div>
+						<div class="gallery-item">
+							<img
+								src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80"
+								alt="Dessert Presentation" />
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Chefs Section -->
+		<section class="section" id="chefs">
+			<div class="container">
+				<div class="section-title">
+					<h2>Our Master Chefs</h2>
+				</div>
+				<div class="chef-grid">
+					<div class="chef-card">
+						<div class="chef-image">
+							<img
+								src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=880&q=80"
+								alt="Executive Chef" />
+						</div>
+						<h3>Alexandre Dubois</h3>
+						<span class="chef-role">Executive Chef & Founder</span>
+						<p>
+							With over 25 years of experience, Chef Alexandre brings his French
+							culinary expertise to every dish.
+						</p>
+					</div>
+					<div class="chef-card">
+						<div class="chef-image">
+							<img
+								src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=898&q=80"
+								alt="Pastry Chef" />
+						</div>
+						<h3>Isabelle Laurent</h3>
+						<span class="chef-role">Head Pastry Chef</span>
+						<p>
+							Chef Isabelle creates exquisite desserts that are both visually
+							stunning and delightfully delicious.
+						</p>
+					</div>
+					<div class="chef-card">
+						<div class="chef-image">
+							<img
+								src="https://images.unsplash.com/photo-1607631568262-2c5f1f4b7c2a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+								alt="Sous Chef" />
+						</div>
+						<h3>Marco Valenti</h3>
+						<span class="chef-role">Sous Chef</span>
+						<p>
+							Bringing his Italian heritage to our kitchen, Chef Marco
+							specializes in handmade pasta and sauces.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Events Section -->
+		<section class="section events" id="events">
+			<div class="container">
+				<div class="section-title">
+					<h2>Upcoming Events</h2>
+				</div>
+				<div class="events-grid">
+					<div class="event-card">
+						<div class="event-image">
+							<img
+								src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80"
+								alt="Wine Tasting Event" />
+						</div>
+						<div class="event-content">
+							<span class="event-date">June 15, 2023 | 7:00 PM</span>
+							<h3>Annual Wine Tasting</h3>
+							<p>
+								Join us for an exclusive evening of wine pairing with our
+								sommelier and special guest vintners from Bordeaux.
+							</p>
+							<button class="btn btn-primary">Reserve Spot</button>
+						</div>
+					</div>
+					<div class="event-card">
+						<div class="event-image">
+							<img
+								src="https://images.unsplash.com/photo-1555244162-803834f70033?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80"
+								alt="Chef's Table" />
+						</div>
+						<div class="event-content">
+							<span class="event-date">July 8, 2023 | 6:30 PM</span>
+							<h3>Chef's Table Experience</h3>
+							<p>
+								An intimate dining experience with a personalized menu crafted
+								by Chef Alexandre himself, limited to 10 guests.
+							</p>
+							<button class="btn btn-primary">Reserve Spot</button>
+						</div>
+					</div>
+					<div class="event-card">
+						<div class="event-image">
+							<img
+								src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80"
+								alt="Seasonal Menu Launch" />
+						</div>
+						<div class="event-content">
+							<span class="event-date">August 3, 2023 | 7:30 PM</span>
+							<h3>Summer Menu Launch</h3>
+							<p>
+								Be the first to experience our new seasonal menu featuring the
+								finest summer ingredients and flavors.
+							</p>
+							<button class="btn btn-primary">Reserve Spot</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Testimonials Section -->
+		<section class="section testimonials">
+			<div class="container">
+				<div class="section-title">
+					<h2>Guest Experiences</h2>
+				</div>
+				<div class="testimonial-slider">
+					<div class="testimonial">
+						<p class="testimonial-text">
+							"An absolutely phenomenal dining experience. Every dish was a
+							masterpiece of flavor and presentation. The service was
+							impeccable, and the ambiance was perfect for our anniversary
+							celebration."
+						</p>
+						<p class="testimonial-author">- Emma & James Richardson</p>
+					</div>
+					<div class="testimonial-controls">
+						<button id="prev-testimonial">
+							<i class="fas fa-chevron-left"></i>
+						</button>
+						<button id="next-testimonial">
+							<i class="fas fa-chevron-right"></i>
+						</button>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Awards Section -->
+		<section class="section awards">
+			<div class="container">
+				<div class="section-title">
+					<h2>Recognition & Awards</h2>
+				</div>
+				<div class="awards-grid">
+					<div class="award-item">
+						<div class="award-icon">
+							<i class="fas fa-star"></i>
+						</div>
+						<h3>Michelin Star</h3>
+						<p>2020, 2021, 2022, 2023</p>
+					</div>
+					<div class="award-item">
+						<div class="award-icon">
+							<i class="fas fa-award"></i>
+						</div>
+						<h3>World's 50 Best</h3>
+						<p>Ranked #27, 2022</p>
+					</div>
+					<div class="award-item">
+						<div class="award-icon">
+							<i class="fas fa-medal"></i>
+						</div>
+						<h3>AAA Five Diamond</h3>
+						<p>2018 - 2023</p>
+					</div>
+					<div class="award-item">
+						<div class="award-icon">
+							<i class="fas fa-trophy"></i>
+						</div>
+						<h3>James Beard Award</h3>
+						<p>Best Chef, 2019</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Reservation Section -->
+		<section class="section reservation" id="reservation">
+			<div class="container">
+				<div class="section-title">
+					<h2>Reservations</h2>
+				</div>
+				<form class="reservation-form">
+					<div class="form-group">
+						<input type="text" class="form-control" placeholder=" " required />
+						<label>Full Name</label>
+					</div>
+					<div class="form-group">
+						<input type="email" class="form-control" placeholder=" " required />
+						<label>Email Address</label>
+					</div>
+					<div class="form-group">
+						<input type="tel" class="form-control" placeholder=" " required />
+						<label>Phone Number</label>
+					</div>
+					<div class="form-group">
+						<input type="date" class="form-control" required />
+					</div>
+					<div class="form-group">
+						<input type="time" class="form-control" required />
+					</div>
+					<div class="form-group">
+						<select class="form-control" required>
+							<option value="" disabled selected>Number of Guests</option>
+							<option value="1">1 Person</option>
+							<option value="2">2 People</option>
+							<option value="3">3 People</option>
+							<option value="4">4 People</option>
+							<option value="5">5+ People</option>
+						</select>
+					</div>
+					<div class="form-group">
+						<textarea
+							class="form-control"
+							placeholder="Special Requests"></textarea>
+					</div>
+					<button type="submit" class="btn btn-primary">Reserve Now</button>
+				</form>
+			</div>
+		</section>
+
+		<!-- Footer -->
+		<footer>
+			<div class="container">
+				<div class="footer-content">
+					<div class="footer-column">
+						<h3>Éclat Restaurant</h3>
+						<p>
+							123 Luxury Avenue<br />Metropolis, CA 90210<br />United States
+						</p>
+					</div>
+					<div class="footer-column">
+						<h3>Hours</h3>
+						<p>
+							Monday - Thursday: 5:30 PM - 10:00 PM<br />Friday - Saturday: 5:00
+							PM - 11:00 PM<br />Sunday: 5:00 PM - 9:00 PM
+						</p>
+					</div>
+					<div class="footer-column">
+						<h3>Contact</h3>
+						<p>Phone: (123) 456-7890<br />Email: info@eclatrestaurant.com</p>
+						<div class="social-links">
+							<a href="#"><i class="fab fa-instagram"></i></a>
+							<a href="#"><i class="fab fa-facebook-f"></i></a>
+							<a href="#"><i class="fab fa-twitter"></i></a>
+						</div>
+					</div>
+					<div class="footer-column">
+						<h3>Newsletter</h3>
+						<p>Subscribe to receive updates on special events and menus</p>
+						<form>
+							<div class="form-group">
+								<input
+									type="email"
+									class="form-control"
+									placeholder="Your Email"
+									required />
+							</div>
+							<button type="submit" class="btn btn-primary">Subscribe</button>
+						</form>
+					</div>
+				</div>
+				<div class="copyright">
+					<p>
+						&copy; 2025 Éclat Restaurant. All rights reserved. Developed by
+						<a
+							target="_blank"
+							class="IP"
+							href="https://infinitepixels.netlify.app/">
+							<span class="white">Infinite</span>Pixels</a
+						>
+					</p>
+				</div>
+			</div>
+		</footer>
+
+		<!-- Back to Top Button -->
+		<div class="back-to-top" id="backToTop">
+			<i class="fas fa-chevron-up"></i>
+		</div>
+		<script src="logic.js"></script>
+	</body>
+</html>
